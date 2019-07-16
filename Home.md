@@ -1,1 +1,14 @@
-# # Welcome to the Technical_Documentation wiki!
+# 集合
+  * Connection接口:
+    1. list:有序、可重复
+       __ArrayList
+       优点: 底层数据结构是数组，查询快，增删慢。
+       缺点: 线程不安全，效率高
+       __Vector
+       优点: 底层数据结构是数组，查询快，增删慢。
+       缺点: 线程安全，效率低
+       __LinkedList
+       优点: 底层数据结构是链表，查询慢，增删快。
+       缺点: 线程不安全，效率高
+    
+   
